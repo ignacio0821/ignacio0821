@@ -12,7 +12,7 @@ An infrastructure and network automation engineer building reliable systems from
 
 #### 🔬 Infrastructure & DevOps
 * **Infrastructure & Lab:** Cisco CML (20-Node Topology), Cisco ENCOR Architecture
-* **DevOps & Hygiene:** GitHub Actions CI/CD, Black Code Formatting, Git Version Control
+* **DevOps & Hygiene:** GitHub Actions CI/CD (`compileall` + `Black`), Grouped Dependabot, `detect-secrets` Pre-Commit Gates, Git Version Control
 
 ---
 
@@ -22,4 +22,12 @@ An infrastructure and network automation engineer building reliable systems from
 * 🌐 **[ccnp-encor-infrastructure-automation](https://github.com/ignacio0821/ccnp-encor-infrastructure-automation)** — Cisco CCNP ENCOR blueprint routing protocols, Named Mode EIGRP, multi-hop tunnel overlays, and simulated testbeds.
 * 🤖 **[CCNA_Automation](https://github.com/ignacio0821/CCNA_Automation)** — Network programmability sandbox documenting programmatic device abstractions, RESTful API integrations, and discrete mathematical proof engines.
 * 🗺️ **[multi-router-automation](https://github.com/ignacio0821/multi-router-automation)** — Multi-node parallel orchestration, secure environment topology mapping, and error-handling matrices.
+* 🛰️ **[CS50P-Autonomous-SAR-RayCasting-Engine](https://github.com/ignacio0821/CS50P-Autonomous-SAR-RayCasting-Engine)** — Autonomous Search & Rescue (SAR) ray-casting engine modeling terrain geometry, LOS sensor coverage, and flight path telemetry (Harvard CS50P Capstone).
 
+
+### 🎓 Verified Credentials, Computer Science & Open-Source Alignment
+
+* **Harvard CS50P — Introduction to Programming with Python:** [Official Verified Certificate](https://harvard.edu)
+* **Harvard CS50x — Introduction to Computer Science:** Systems Programming, C, Memory Architecture, Data Structures & Algorithms *(Starting November 2026)*
+* **Discrete Mathematics & Algorithmic Logic:** Active self-study (*Rosen* & *Lewis*) paired with custom Python discrete mathematics proof engines; **UC San Diego** *Mathematical Thinking in Computer Science* (Coursera Verified Track — *Scheduled Early 2027*)
+* **Open-Source Security & SAR Domain Alignment:** Actively engaged with **OpenSSF** supply-chain security standards; developing autonomous geospatial/SAR ray-casting engines designed for **TEXSAR** and **Open Athena** operational workflows.
